@@ -1,10 +1,24 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bulkblock-desc": "خاص صفحے دے متن ڈبے وچ لسٹ ݙے تے ورتن آلیاں کوں بند کرݨ دی اجازت ݙیندی ہے",
+	"bulkblock-intro": "ایہ صفحہ تُہاکوں ہکو ویلے کئی ورتن آلے بند کرݨ ݙیندے۔ ہیٹھ ڈبے وچ موجود ورتن آلیاں دے ناں، ہر لائن تے ہک، تے وجہ تے بند مدت لکھو۔",
 	"bulkblock-usernames": "ورتݨ ناں:",
 	"bulkblock-reason": "وجہ:",
-	"bulkblock-expiry": "مُکسی:"
+	"bulkblock-submit": "بند کرو",
+	"bulkblock-no-usernames": "کُئی درست ورتن آلا ناں کائنی ݙتا ڳیا۔",
+	"bulkblock-success": "$1 {{PLURAL:$1|ورتن آلا بند تھیا|ورتن آلے بند تھئے}}۔",
+	"bulkblock-invalid-username": "'$1' درست ورتن آلا ناں کائنی۔",
+	"bulkblock-non-existing-username": "'$1' ورتن آلا موجود کائنی۔",
+	"bulkblock-already-blocked": "'$1' ورتن آلا پہلے بند ہے۔",
+	"bulkblock-failed": "$1 {{PLURAL:$1|ورتن آلا|ورتن آلے}} بند کائنی تھی سڳے۔",
+	"bulkblock-log-failed": "'$1' ورتن آلے کیتے لاگ ریکارڈ پاوݨ وچ ناکام",
+	"bulkblock-errors": "ہیٹھ ݙتیاں {{PLURAL:$1|غلطی|غلطیاں}} تھئیاں:",
+	"bulkblock-expiry": "مُکسی:",
+	"action-bulkblock": "ورتن آلے بیچ وچ بند کرو",
+	"right-bulkblock": "ورتن آلے وݙی ڳنتری وچ روکو"
 }
